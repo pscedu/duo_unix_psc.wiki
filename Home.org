@@ -1,6 +1,6 @@
 Welcome to the duo_unix_psc wiki!
 
-** Example application of duo_unix-1.10.0-psc.patch to duo_unix-1.10.0 source
+** Example: Apply duo_unix-1.10.0-psc.patch to duo_unix-1.10.0 source
 
 The following example illustrates application of the duo_unix-1.10.0-psc.patch file to the duo_unix-1.10.0 source on a CentOS 7.x host. You will need to adapt the commands, paths to files, and configuration options to suit your needs and environment.
 
