@@ -9,7 +9,7 @@ The following example illustrates application of the duo_unix-1.10.0-psc.patch f
    $ mkdir -p /tmp/duo/src
 #+END_EXAMPLE
 
-(ii) Retrieve the duo_unix-1.10.0.tar.gz source code tarball and verify its SHA1 checksum (listed at https://duo.com/docs/checksums#duounix):
+(ii) Retrieve the /duo_unix-1.10.0.tar.gz/ source code tarball and verify its SHA1 checksum (listed at https://duo.com/docs/checksums#duounix):
 #+BEGIN_EXAMPLE
    $ cd /tmp/duo/src
    $ wget -q https://dl.duosecurity.com/duo_unix-1.10.0.tar.gz
@@ -17,7 +17,7 @@ The following example illustrates application of the duo_unix-1.10.0-psc.patch f
    8041290cfc445fa68a430f6d80832bcf9e4e05b6  duo_unix-1.10.0.tar.gz
 #+END_EXAMPLE
 
-(iii) Retrieve the duo_unix-1.10.0-psc.patch file and verify its GnuPG signature:
+(iii) Retrieve the /duo_unix-1.10.0-psc.patch/ file and verify its GnuPG signature:
 #+BEGIN_EXAMPLE
    $ wget -q https://raw.githubusercontent.com/pscedu/duo_unix_psc/master/duo_unix-1.10.0-psc.patch
    $ wget -q https://raw.githubusercontent.com/pscedu/duo_unix_psc/master/duo_unix-1.10.0-psc.patch.asc
@@ -30,7 +30,7 @@ The following example illustrates application of the duo_unix-1.10.0-psc.patch f
    Primary key fingerprint: EBCA 75E3 09D5 9A36 6AE0  8F4E 3B6F D8C6 72B3 F1F2
 #+END_EXAMPLE
 
-(iv) Extract the `duo_unix-1.10.0.tar.gz` tarball and apply the patch:
+(iv) Extract the /duo_unix-1.10.0.tar.gz/ tarball and apply the patch:
 #+BEGIN_EXAMPLE
    $ tar zxf duo_unix-1.10.0.tar.gz
    $ patch -p0 <duo_unix-1.10.0-psc.patch
@@ -48,6 +48,14 @@ The following example illustrates application of the duo_unix-1.10.0-psc.patch f
    $ ./configure --help
 #+END_EXAMPLE
 
-   The prefix parameter defines where most of the software should be installed (default: /usr/local).  
-   The sysconfdir parameter defines where the security-sensitive DUO configuration files should go (default: /etc/duo).  
-   The with-pam parameter defines where the DUO Linux-PAM modules should be installed (default: /lib64/security).  
++ The /prefix/ parameter defines where most of the software should be installed (default: /usr/local).
++ The /sysconfdir/ parameter defines where the security-sensitive DUO configuration files should go (default: /etc/duo).  
++ The /with-pam/ parameter defines where the DUO Linux-PAM modules should be installed (default: /lib64/security).
+
+#+BEGIN_EXAMPLE
+   $ ./configure --prefix=/opt/duo --sysconfdir=/opt/duo/etc --with-pam=/opt/duo/pam
+   ...
+   $ make
+   ...
+   $ sudo make install
+#+END_EXAMPLE
