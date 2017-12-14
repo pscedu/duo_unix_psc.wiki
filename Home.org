@@ -45,6 +45,7 @@ The following example illustrates application of the duo_unix-1.10.0-psc.patch f
 
    Check the `configure` options:
 #+BEGIN_EXAMPLE
+   $ cd duo_unix-1.10.0
    $ ./configure --help
 #+END_EXAMPLE
 
